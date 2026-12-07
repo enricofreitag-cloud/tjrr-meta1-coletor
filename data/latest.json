@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "collectedAt": "2026-12-06T22:47:10.143Z",
-  "sourceUpdatedAt": "06/12/2026 02:51:01",
+  "collectedAt": "2026-12-07T15:17:53.013Z",
+  "sourceUpdatedAt": "07/12/2026 10:27:09",
   "sourceUrl": "https://estatistica.tjrr.jus.br/painel/meta-1",
   "units": [
     {
@@ -70,12 +70,12 @@
     },
     {
       "name": "2ª VARA CÍVEL",
-      "distributed": 2260,
+      "distributed": 2261,
       "entries": 120,
       "exits": 192,
       "judged": 1963,
-      "fulfillment": 0.8971663619744058,
-      "necessary": 225,
+      "fulfillment": 0.8967565098218364,
+      "necessary": 226,
       "monthly": [
         {
           "period": "2025-12",
@@ -127,18 +127,18 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.8971663619744058
+          "fulfillment": 0.8967565098218364
         }
       ]
     },
     {
       "name": "3ª VARA CÍVEL",
-      "distributed": 2280,
+      "distributed": 2282,
       "entries": 23,
       "exits": 133,
       "judged": 2050,
-      "fulfillment": 0.9447004608294931,
-      "necessary": 120,
+      "fulfillment": 0.9438305709023941,
+      "necessary": 122,
       "monthly": [
         {
           "period": "2025-12",
@@ -190,18 +190,18 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.9447004608294931
+          "fulfillment": 0.9438305709023941
         }
       ]
     },
     {
       "name": "4ª VARA CÍVEL",
-      "distributed": 2142,
+      "distributed": 2141,
       "entries": 62,
       "exits": 147,
       "judged": 1661,
-      "fulfillment": 0.8074866310160428,
-      "necessary": 396,
+      "fulfillment": 0.8078793774319066,
+      "necessary": 395,
       "monthly": [
         {
           "period": "2025-12",
@@ -253,7 +253,7 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.8074866310160428
+          "fulfillment": 0.8078793774319066
         }
       ]
     }
