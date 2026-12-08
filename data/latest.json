@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "collectedAt": "2026-12-07T15:17:53.013Z",
-  "sourceUpdatedAt": "07/12/2026 10:27:09",
+  "collectedAt": "2026-12-08T05:00:35.153Z",
+  "sourceUpdatedAt": "07/12/2026 17:18:47",
   "sourceUrl": "https://estatistica.tjrr.jus.br/painel/meta-1",
   "units": [
     {
       "name": "1ª VARA CÍVEL",
       "distributed": 2177,
       "entries": 111,
-      "exits": 144,
-      "judged": 1535,
-      "fulfillment": 0.7159514925373134,
-      "necessary": 609,
+      "exits": 145,
+      "judged": 1536,
+      "fulfillment": 0.7167522165188988,
+      "necessary": 607,
       "monthly": [
         {
           "period": "2025-12",
@@ -64,7 +64,7 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.7159514925373134
+          "fulfillment": 0.7167522165188988
         }
       ]
     },
@@ -133,12 +133,12 @@
     },
     {
       "name": "3ª VARA CÍVEL",
-      "distributed": 2282,
+      "distributed": 2283,
       "entries": 23,
       "exits": 133,
       "judged": 2050,
-      "fulfillment": 0.9438305709023941,
-      "necessary": 122,
+      "fulfillment": 0.9433962264150944,
+      "necessary": 123,
       "monthly": [
         {
           "period": "2025-12",
@@ -190,7 +190,7 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.9438305709023941
+          "fulfillment": 0.9433962264150944
         }
       ]
     },
