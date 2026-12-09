@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "collectedAt": "2026-12-08T05:00:35.153Z",
-  "sourceUpdatedAt": "07/12/2026 17:18:47",
+  "collectedAt": "2026-12-09T01:51:14.671Z",
+  "sourceUpdatedAt": "08/12/2026 17:21:25",
   "sourceUrl": "https://estatistica.tjrr.jus.br/painel/meta-1",
   "units": [
     {
       "name": "1ª VARA CÍVEL",
-      "distributed": 2177,
+      "distributed": 2187,
       "entries": 111,
       "exits": 145,
       "judged": 1536,
-      "fulfillment": 0.7167522165188988,
-      "necessary": 607,
+      "fulfillment": 0.7134231305155597,
+      "necessary": 617,
       "monthly": [
         {
           "period": "2025-12",
@@ -64,18 +64,18 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.7167522165188988
+          "fulfillment": 0.7134231305155597
         }
       ]
     },
     {
       "name": "2ª VARA CÍVEL",
-      "distributed": 2261,
+      "distributed": 2272,
       "entries": 120,
       "exits": 192,
       "judged": 1963,
-      "fulfillment": 0.8967565098218364,
-      "necessary": 226,
+      "fulfillment": 0.8922727272727272,
+      "necessary": 237,
       "monthly": [
         {
           "period": "2025-12",
@@ -127,18 +127,18 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.8967565098218364
+          "fulfillment": 0.8922727272727272
         }
       ]
     },
     {
       "name": "3ª VARA CÍVEL",
-      "distributed": 2283,
+      "distributed": 2287,
       "entries": 23,
       "exits": 133,
       "judged": 2050,
-      "fulfillment": 0.9433962264150944,
-      "necessary": 123,
+      "fulfillment": 0.9416628387689481,
+      "necessary": 127,
       "monthly": [
         {
           "period": "2025-12",
@@ -190,18 +190,18 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.9433962264150944
+          "fulfillment": 0.9416628387689481
         }
       ]
     },
     {
       "name": "4ª VARA CÍVEL",
-      "distributed": 2141,
-      "entries": 62,
+      "distributed": 2148,
+      "entries": 60,
       "exits": 147,
-      "judged": 1661,
-      "fulfillment": 0.8078793774319066,
-      "necessary": 395,
+      "judged": 1659,
+      "fulfillment": 0.8049490538573508,
+      "necessary": 402,
       "monthly": [
         {
           "period": "2025-12",
@@ -209,51 +209,51 @@
         },
         {
           "period": "2026-01",
-          "fulfillment": 0.3395061728395062
+          "fulfillment": 0.34375
         },
         {
           "period": "2026-02",
-          "fulfillment": 0.4601226993865031
+          "fulfillment": 0.46439628482972134
         },
         {
           "period": "2026-03",
-          "fulfillment": 0.5776515151515151
+          "fulfillment": 0.580952380952381
         },
         {
           "period": "2026-04",
-          "fulfillment": 0.7083946980854198
+          "fulfillment": 0.7100591715976331
         },
         {
           "period": "2026-05",
-          "fulfillment": 0.8911242603550296
+          "fulfillment": 0.8931116389548693
         },
         {
           "period": "2026-06",
-          "fulfillment": 0.8438697318007663
+          "fulfillment": 0.8453410182516811
         },
         {
           "period": "2026-07",
-          "fulfillment": 0.7857683573050719
+          "fulfillment": 0.7852807283763278
         },
         {
           "period": "2026-08",
-          "fulfillment": 0.7947019867549668
+          "fulfillment": 0.794293297942933
         },
         {
           "period": "2026-09",
-          "fulfillment": 0.7944544906570223
+          "fulfillment": 0.7940821256038647
         },
         {
           "period": "2026-10",
-          "fulfillment": 0.8044662309368191
+          "fulfillment": 0.8041462084015275
         },
         {
           "period": "2026-11",
-          "fulfillment": 0.8139650872817955
+          "fulfillment": 0.8136863136863137
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.8078793774319066
+          "fulfillment": 0.8049490538573508
         }
       ]
     }
