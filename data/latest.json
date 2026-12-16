@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "collectedAt": "2026-12-16T15:22:57.772Z",
-  "sourceUpdatedAt": "16/12/2026 10:29:09",
+  "collectedAt": "2026-12-16T23:03:02.108Z",
+  "sourceUpdatedAt": "16/12/2026 18:22:51",
   "sourceUrl": "https://estatistica.tjrr.jus.br/painel/meta-1",
   "units": [
     {
       "name": "1ª VARA CÍVEL",
       "distributed": 2241,
       "entries": 111,
-      "exits": 148,
+      "exits": 150,
       "judged": 1651,
-      "fulfillment": 0.7490925589836661,
-      "necessary": 553,
+      "fulfillment": 0.7497729336966394,
+      "necessary": 551,
       "monthly": [
         {
           "period": "2025-12",
@@ -64,7 +64,7 @@
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.7490925589836661
+          "fulfillment": 0.7497729336966394
         }
       ]
     },
@@ -133,12 +133,12 @@
     },
     {
       "name": "3ª VARA CÍVEL",
-      "distributed": 2346,
-      "entries": 23,
-      "exits": 136,
-      "judged": 2089,
-      "fulfillment": 0.93551276309897,
-      "necessary": 144,
+      "distributed": 2345,
+      "entries": 22,
+      "exits": 137,
+      "judged": 2097,
+      "fulfillment": 0.9403587443946189,
+      "necessary": 133,
       "monthly": [
         {
           "period": "2025-12",
@@ -158,50 +158,50 @@
         },
         {
           "period": "2026-04",
-          "fulfillment": 1.018840579710145
+          "fulfillment": 1.0203193033381712
         },
         {
           "period": "2026-05",
-          "fulfillment": 0.9953325554259043
+          "fulfillment": 0.9964953271028038
         },
         {
           "period": "2026-06",
-          "fulfillment": 1.0132075471698114
+          "fulfillment": 1.0141643059490084
         },
         {
           "period": "2026-07",
-          "fulfillment": 0.922962962962963
+          "fulfillment": 0.9236471460340994
         },
         {
           "period": "2026-08",
-          "fulfillment": 0.9016817593790427
+          "fulfillment": 0.9022653721682848
         },
         {
           "period": "2026-09",
-          "fulfillment": 0.9107656879677605
+          "fulfillment": 0.9112903225806451
         },
         {
           "period": "2026-10",
-          "fulfillment": 0.9599583983359334
+          "fulfillment": 0.9604578563995838
         },
         {
           "period": "2026-11",
-          "fulfillment": 0.9522458628841608
+          "fulfillment": 0.9526963103122044
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.93551276309897
+          "fulfillment": 0.9403587443946189
         }
       ]
     },
     {
       "name": "4ª VARA CÍVEL",
-      "distributed": 2217,
+      "distributed": 2216,
       "entries": 54,
-      "exits": 148,
-      "judged": 1742,
-      "fulfillment": 0.8205369759773905,
-      "necessary": 381,
+      "exits": 147,
+      "judged": 1750,
+      "fulfillment": 0.8243052284503062,
+      "necessary": 373,
       "monthly": [
         {
           "period": "2025-12",
@@ -233,27 +233,27 @@
         },
         {
           "period": "2026-07",
-          "fulfillment": 0.7905559786747905
+          "fulfillment": 0.7899543378995434
         },
         {
           "period": "2026-08",
-          "fulfillment": 0.7989347536617842
+          "fulfillment": 0.7984031936127745
         },
         {
           "period": "2026-09",
-          "fulfillment": 0.7983040581465778
+          "fulfillment": 0.7978208232445521
         },
         {
           "period": "2026-10",
-          "fulfillment": 0.8079868708971554
+          "fulfillment": 0.8075451066156369
         },
         {
           "period": "2026-11",
-          "fulfillment": 0.8167250876314471
+          "fulfillment": 0.8163163163163163
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.8205369759773905
+          "fulfillment": 0.8243052284503062
         }
       ]
     }
