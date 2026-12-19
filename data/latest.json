@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "collectedAt": "2026-12-19T12:57:14.043Z",
-  "sourceUpdatedAt": "19/12/2026 04:13:13",
+  "collectedAt": "2026-12-19T17:37:11.025Z",
+  "sourceUpdatedAt": "19/12/2026 12:21:45",
   "sourceUrl": "https://estatistica.tjrr.jus.br/painel/meta-1",
   "units": [
     {
@@ -70,12 +70,12 @@
     },
     {
       "name": "2ª VARA CÍVEL",
-      "distributed": 2364,
-      "entries": 114,
-      "exits": 307,
-      "judged": 2046,
-      "fulfillment": 0.9424228466144634,
-      "necessary": 125,
+      "distributed": 2363,
+      "entries": 113,
+      "exits": 440,
+      "judged": 2045,
+      "fulfillment": 1.0044204322200392,
+      "necessary": -9,
       "monthly": [
         {
           "period": "2025-12",
@@ -83,51 +83,51 @@
         },
         {
           "period": "2026-01",
-          "fulfillment": 0.295
+          "fulfillment": 0.2964824120603015
         },
         {
           "period": "2026-02",
-          "fulfillment": 0.5681818181818182
+          "fulfillment": 0.5698005698005698
         },
         {
           "period": "2026-03",
-          "fulfillment": 0.6463414634146342
+          "fulfillment": 0.6474694589877836
         },
         {
           "period": "2026-04",
-          "fulfillment": 0.6751336898395722
+          "fulfillment": 0.6760374832663989
         },
         {
           "period": "2026-05",
-          "fulfillment": 0.7494456762749445
+          "fulfillment": 0.7502774694783574
         },
         {
           "period": "2026-06",
-          "fulfillment": 0.7253839205058717
+          "fulfillment": 0.7260397830018083
         },
         {
           "period": "2026-07",
-          "fulfillment": 0.6469314079422382
+          "fulfillment": 0.6473988439306358
         },
         {
           "period": "2026-08",
-          "fulfillment": 0.7398477157360406
+          "fulfillment": 0.7403174603174603
         },
         {
           "period": "2026-09",
-          "fulfillment": 0.755935946990613
+          "fulfillment": 0.7563535911602209
         },
         {
           "period": "2026-10",
-          "fulfillment": 0.7711319822046465
+          "fulfillment": 0.7718951014349332
         },
         {
           "period": "2026-11",
-          "fulfillment": 0.892673821745217
+          "fulfillment": 0.8922071861875875
         },
         {
           "period": "2026-12",
-          "fulfillment": 0.9424228466144634
+          "fulfillment": 1.0044204322200392
         }
       ]
     },
