@@ -17,8 +17,7 @@ em cubo temporário da sessão, com ordenação cronológica. Não depende da me
 selecionada no gráfico mensal do TJRR. Confere dimensão, medida, completude e
 o último acumulado contra o KPI geral; divergências interrompem a publicação.
 
-GitHub Actions: repositório **público**, runner padrão `ubuntu-24.04`, duas vezes
-por dia: 00h15 e 12h15 de Boa Vista (04h15 e 16h15 UTC). Execução manual disponível.
+GitHub Actions: repositório **público**, runner padrão `ubuntu-24.04`, a cada hora, no minuto 15. Execução manual disponível.
 Agendamento autorizado e ativo com `ENABLE_SCHEDULE=true`.
 Timeout de 45 segundos por chamada; até duas sessões de quatro minutos, com
 intervalo de dez segundos. Limite global de quinze minutos e execução serializada.

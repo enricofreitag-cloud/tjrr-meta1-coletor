@@ -1,8 +1,8 @@
 name: Publicar indicadores Meta 1
 on:
   schedule:
-    # UTC: 04:15 / 16:15 = 00:15 / 12:15 em Boa Vista (UTC-4).
-    - cron: '15 4,16 * * *'
+    # A cada hora, no minuto 15 UTC.
+    - cron: '15 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
